@@ -1,7 +1,6 @@
 # SPARC
 
-PyTorch implementation of **Structural Pattern migration for
-Archive-enhanced multi-behavior Recommendation via Cross-user transfer**.
+PyTorch implementation of **Transfer Structure, Not Item Identity: Structural Pattern Migration for Archive-Enhanced Multi-behavior Recommendation (2026)**.
 
 The archive contains the single-file training/evaluation script and a data
 format checker. It does **not** redistribute any interactions. Tmall,
